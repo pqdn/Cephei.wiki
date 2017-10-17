@@ -2,4 +2,4 @@
 
 ## Guides
 - [[Создание новых веток в гите]]
-- [[Создание pull requests]]
+- [[Pull requests, how to]]
